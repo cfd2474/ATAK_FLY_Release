@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.13.0)
+# ATAK DJI FLY — pilot guide (v0.13.1)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
