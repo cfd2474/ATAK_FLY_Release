@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.14.0)
+# ATAK DJI FLY — pilot guide (v0.14.1)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -57,7 +57,7 @@ apksigner verify --print-certs AtakDjiFly-vX.Y.Z-release.apk
 **The ATAK DJI Fly plugin** is a second, optional download with its own
 release. You only need it for **Import from ATAK** (section 5).
 1. Pick the APK for your ATAK version, for example
-   `ATAK-Plugin-ATAKDJIFly-0.14.0--5.8.0-civ-release.apk` for ATAK 5.8.
+   `ATAK-Plugin-ATAKDJIFly-0.14.1--5.8.0-civ-release.apk` for ATAK 5.8.
    ATAK's version is in ATAK › Settings › About.
 2. Install it, then load it in **ATAK › Plugins**.
 3. The plugin carries this app. If the app isn't installed, or is older than
