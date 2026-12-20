@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.13.1)
+# ATAK DJI FLY — pilot guide (v0.14.0)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -53,6 +53,19 @@ key, and the certificate's SHA-256 digest must be
 ```
 apksigner verify --print-certs AtakDjiFly-vX.Y.Z-release.apk
 ```
+
+**The ATAK DJI Fly plugin** is a second, optional download with its own
+release. You only need it for **Import from ATAK** (section 5).
+1. Pick the APK for your ATAK version, for example
+   `ATAK-Plugin-ATAKDJIFly-0.14.0--5.8.0-civ-release.apk` for ATAK 5.8.
+   ATAK's version is in ATAK › Settings › About.
+2. Install it, then load it in **ATAK › Plugins**.
+3. The plugin carries this app. If the app isn't installed, or is older than
+   the plugin's copy, the plugin offers to install or update it.
+
+The plugin is built and signed by the TAK Product Center's third-party
+pipeline. It loads in the ATAK from the Play Store or tak.gov, not in a
+developer build of ATAK.
 
 ## 3. The home screen
 On the left you see the TAK status, **About This App**, **Quit**, and six
@@ -122,13 +135,25 @@ Press **Save**.
 ## 5. Set up TAK
 Open **TAK Setup**.
 
-**Add a server** in one of three ways, as in ATAK:
+**Add a server** in one of four ways:
 - **Sign in (enroll for a certificate):** the server's address and your TAK
   user name and password. The app gets a client certificate from the
   server's enrollment port.
 - **Import data package (.zip):** a connection package from your TAK admin.
 - **Certificate files (.p12):** choose the client certificate and trust store
   by hand.
+- **Import from ATAK:** use the server and certificate that ATAK on this
+  device is already enrolled with. Android doesn't let one app read another
+  app's certificates, so this needs the **ATAK DJI Fly plugin** loaded in
+  ATAK. It is a separate download (section 2).
+  1. In the plugin, pick the server and tap **Send**.
+  2. This app opens a check screen. It shows the server, the certificate's
+     name and expiry date, and which ATAK sent it.
+  3. Tap **Save server**. Nothing is saved until you do.
+
+  Approving that ATAK lets later certificate updates for the same server save
+  without asking. A new server always asks.
+  **TAK Setup › Import from ATAK › Forget approved ATAK** withdraws the approval.
 
 **Call signs.** *Operator callsign* is you; your own position is sent if you
 allow location access. *Aircraft callsign* is the drone on the map.
@@ -244,6 +269,9 @@ Passwords are never written to it.
 - Flight logs and the pilot list stay on the tablet unless you share or
   export them.
 - Check for Updates contacts GitHub only when you press it.
+- Import from ATAK accepts servers only from ATAK itself (ATAK-CIV, MIL or
+  GOV), and saves nothing new without your approval. A server waiting for
+  approval is held in memory only and is discarded after 10 minutes.
 
 ---
 Not affiliated with, endorsed by or supported by DJI or the TAK Product

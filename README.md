@@ -4,8 +4,13 @@ ATAK DJI FLY is an Android app that sends the live FPV video and position
 from DJI goggles to TAK (ATAK, WinTAK, iTAK). This repository holds the
 signed release APKs; the source code is kept elsewhere.
 
-**Download:** see [Releases](../../releases). Each release has the APK and
-what changed.
+**Download:** see [Releases](../../releases). There are two kinds:
+- **The app** (`vX.Y.Z`, e.g. v0.14.0): `AtakDjiFly-vX.Y.Z-release.apk`.
+  This is all most pilots need.
+- **The ATAK plugin** (`plugin-vX.Y.Z`): optional. One APK per ATAK
+  version. Lets the app use the TAK Server certificate that ATAK is already
+  enrolled with (**Import from ATAK**), and carries a copy of the app.
+
 **How to use it:** see the [pilot guide](GUIDE.md).
 
 ## What it does
@@ -53,6 +58,22 @@ apksigner verify --print-certs AtakDjiFly-vX.Y.Z-release.apk
 
 The certificate SHA-256 digest must be
 `5a8c5d9d08f708979a0613f930ae3844654c1e17d9a30440e86544090e85fd27`.
+
+## The ATAK plugin (optional)
+1. Download the plugin APK for your ATAK version from the latest
+   `plugin-vX.Y.Z` release, e.g.
+   `ATAK-Plugin-ATAKDJIFly-0.14.0--5.8.0-civ-release.apk` for ATAK 5.8.
+2. Install it and load it in **ATAK › Plugins**.
+3. In the plugin, install or update the app if it offers to, then pick a
+   server and tap **Send**. The app shows what it received and saves nothing
+   until you tap **Save server**.
+
+The plugin is built and signed by the TAK Product Center's third-party
+pipeline (certificate "TAK Product Center ATAK Untrusted Plugin Release",
+SHA-256 digest
+`f24a38057275fcecf67be975ab803d12f75dc23581bef69cba9eb03a15bb8c17`). It
+loads in the ATAK from the Play Store or tak.gov, not in a developer build
+of ATAK. The app's **Check for Updates** updates only the app.
 
 ## First use
 1. **Video Stream:** the built-in server is on, so ATAK on this tablet can
