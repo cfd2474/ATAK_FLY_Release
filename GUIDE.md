@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.14.1)
+# ATAK DJI FLY — pilot guide (v0.15.1)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -55,9 +55,10 @@ apksigner verify --print-certs AtakDjiFly-vX.Y.Z-release.apk
 ```
 
 **The ATAK DJI Fly plugin** is a second, optional download with its own
-release. You only need it for **Import from ATAK** (section 5).
+release. You only need it for **Import from ATAK** and **Let ATAK share my
+position** (section 5).
 1. Pick the APK for your ATAK version, for example
-   `ATAK-Plugin-ATAKDJIFly-0.14.1--5.8.0-civ-release.apk` for ATAK 5.8.
+   `ATAK-Plugin-ATAKDJIFly-0.15.1--5.8.0-civ-release.apk` for ATAK 5.8.
    ATAK's version is in ATAK › Settings › About.
 2. Install it, then load it in **ATAK › Plugins**.
 3. The plugin carries this app. If the app isn't installed, or is older than
@@ -157,6 +158,15 @@ Open **TAK Setup**.
 
 **Call signs.** *Operator callsign* is you; your own position is sent if you
 allow location access. *Aircraft callsign* is the drone on the map.
+
+**Let ATAK share my position** (off by default). If ATAK on this tablet
+already puts you on the map, turn this on so you don't appear twice. It needs
+the ATAK DJI Fly plugin 0.15.0 or newer loaded in ATAK. While ATAK is sharing
+its location on every server this app is connected to, this app stops sending
+your position and links the aircraft to your ATAK marker. The line under the
+switch says who is sending your position now. If ATAK closes, stops sharing
+its location, or isn't on one of this app's servers, this app sends your
+position again, within about a minute at most.
 
 **View cone.** *Cone width (°)* and *Cone length (m)* draw the camera's view
 on the map from the aircraft's heading. The default is 30° by 50 m. When the
