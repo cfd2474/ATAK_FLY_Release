@@ -5,7 +5,7 @@ from DJI goggles to TAK (ATAK, WinTAK, iTAK). This repository holds the
 signed release APKs; the source code is kept elsewhere.
 
 **Download:** see [Releases](../../releases). There are two kinds:
-- **The app** (`vX.Y.Z`, e.g. v0.15.1): `AtakDjiFly-vX.Y.Z-release.apk`.
+- **The app** (`vX.Y.Z`, e.g. v0.16.0): `AtakDjiFly-vX.Y.Z-release.apk`.
   This is all most pilots need.
 - **The ATAK plugin** (`plugin-vX.Y.Z`): optional. One APK per ATAK
   version. Lets the app use the TAK Server certificate that ATAK is already

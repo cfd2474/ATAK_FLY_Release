@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.15.1)
+# ATAK DJI FLY — pilot guide (v0.16.0)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -156,6 +156,17 @@ Open **TAK Setup**.
   without asking. A new server always asks.
   **TAK Setup › Import from ATAK › Forget approved ATAK** withdraws the approval.
 
+**"Server certificate does not name …".** Your trust store accepts the server,
+but its certificate doesn't list the address you connect to. Many TAK Servers
+only list `takserver`. The app sends nothing and waits for you:
+1. On the server's card, tap **Check certificate**.
+2. Compare the SHA-256 with the one your TAK administrator gives you.
+3. Tap **Trust this certificate** only if they match.
+
+The approval is for that exact certificate, server and address. The app asks
+again when the certificate changes, for example when it is renewed. To take it
+back, tap **Approved certificate › Stop trusting** on the card.
+
 **Call signs.** *Operator callsign* is you; your own position is sent if you
 allow location access. *Aircraft callsign* is the drone on the map.
 
@@ -268,6 +279,7 @@ Passwords are never written to it.
 | Server: connecting / failed | Check the server address, port, stream name and login. The Stream Log has the server's reply |
 | KLV off: "aircraft reports no valid GPS position" or "only N satellites" | Wait for a GPS fix. Video still flows |
 | "this aircraft's telemetry is not verified" | Your aircraft's telemetry hasn't been checked yet, so its position isn't sent. Video still flows |
+| "Server certificate does not name …" | Tap **Check certificate** on the server's card (section 5) |
 | No aircraft in TAK | Check TAK status on Home, the call signs, and that the KLV is sending |
 
 ## 11. Privacy and security
