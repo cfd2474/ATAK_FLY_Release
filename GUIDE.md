@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.16.0)
+# ATAK DJI FLY — pilot guide (v0.17.0)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -121,6 +121,21 @@ to TAK. **Forget password** removes it.
 
 **Aircraft call sign** names the aircraft in the KLV and in TAK. TAK Setup
 uses the same name.
+
+**Video on my marker (indoors / weak GPS)** (off by default). For flying
+indoors, or where the aircraft's GPS can't be trusted. While it's on:
+- No KLV and no aircraft marker are sent. Your flight log still records.
+- Your own marker carries the video link while you stream. In ATAK, tap your
+  marker and then the video button. The link is removed when you stop.
+- With no new GPS fix, your marker stays at your last known position, and its
+  remarks say how old that position is. Go outside for a fix first if the
+  tablet has none.
+- You need a stream URL, a TAK connection, and location access for this app.
+  The built-in video server isn't enough, because other people can't open it.
+- If **Let ATAK share my position** is on, you appear twice while streaming.
+  The video is on the marker this app sends.
+
+Turn it off again before you fly outdoors.
 
 **On this tablet.**
 - **Built-in video server** (on by default). While you stream, ATAK on this
@@ -280,6 +295,8 @@ Passwords are never written to it.
 | KLV off: "aircraft reports no valid GPS position" or "only N satellites" | Wait for a GPS fix. Video still flows |
 | "this aircraft's telemetry is not verified" | Your aircraft's telemetry hasn't been checked yet, so its position isn't sent. Video still flows |
 | "Server certificate does not name …" | Tap **Check certificate** on the server's card (section 5) |
+| KLV off: "video on my marker", and no aircraft in TAK | Turn off **Video on my marker** in Video Stream, then Stop and Start |
+| "Video on my marker: …" on Home | It names what is missing: the stream URL, TAK, location access or a position |
 | No aircraft in TAK | Check TAK status on Home, the call signs, and that the KLV is sending |
 
 ## 11. Privacy and security
