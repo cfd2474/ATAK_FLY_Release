@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.20.1)
+# ATAK DJI FLY — pilot guide (v0.21.0)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -88,10 +88,14 @@ tiles:
 | **Flight Logs** | The app's own log of each flight (section 9) |
 
 On the right, the **Enter Flight** card shows the goggles, the connected
-aircraft's model (blank when none is connected), battery, satellites, height
+aircraft's model ("Not connected" when there is none), battery, satellites, height
 and whether the position (KLV) is being sent. Tap **ENTER FLIGHT** to open the flight screen.
 
-**About This App › Check for Updates** looks for a newer release. It shows
+When a newer version is out, the **About This App** button turns amber and says
+**Update Available**. Tap it to see what's new and install it, or choose
+**Later**.
+
+**About This App › Check for Updates** looks for a newer release right away. It shows
 what's new and downloads only when you say so. Before Android's installer
 asks you to confirm, the app checks the download's checksum, that it is the
 same app, and that it is signed with the same key. Updating isn't allowed
@@ -313,7 +317,9 @@ Passwords are never written to it.
 - The built-in video server only accepts apps on the same tablet.
 - Flight logs and the pilot list stay on the tablet unless you share or
   export them.
-- Check for Updates contacts GitHub only when you press it.
+- The app asks GitHub for its latest version when you open it, then every 6
+  hours while Home is showing, and when you press Check for Updates. It sends
+  only the app's name and version, and downloads nothing until you say so.
 - Import from ATAK accepts servers only from ATAK itself (ATAK-CIV, MIL or
   GOV), and saves nothing new without your approval. A server waiting for
   approval is held in memory only and is discarded after 10 minutes.
