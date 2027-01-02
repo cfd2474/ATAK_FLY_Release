@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.20.0)
+# ATAK DJI FLY — pilot guide (v0.20.1)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -87,9 +87,9 @@ tiles:
 | **Who's Flying?** | The pilot flying now (section 7) |
 | **Flight Logs** | The app's own log of each flight (section 9) |
 
-On the right, the **Enter Flight** card shows the goggles, the aircraft
-(call sign and model), battery, satellites, height and whether the position
-(KLV) is being sent. Tap **ENTER FLIGHT** to open the flight screen.
+On the right, the **Enter Flight** card shows the goggles, the connected
+aircraft's model (blank when none is connected), battery, satellites, height
+and whether the position (KLV) is being sent. Tap **ENTER FLIGHT** to open the flight screen.
 
 **About This App › Check for Updates** looks for a newer release. It shows
 what's new and downloads only when you say so. Before Android's installer
