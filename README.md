@@ -5,7 +5,7 @@ from DJI goggles to TAK (ATAK, WinTAK, iTAK). This repository holds the
 signed release APKs; the source code is kept elsewhere.
 
 **Download:** see [Releases](../../releases). There are two kinds:
-- **The app** (`vX.Y.Z`, e.g. v0.19.0): `AtakDjiFly-vX.Y.Z-release.apk`.
+- **The app** (`vX.Y.Z`, e.g. v0.20.0): `AtakDjiFly-vX.Y.Z-release.apk`.
   This is all most pilots need.
 - **The ATAK plugin** (`plugin-vX.Y.Z`): optional. One APK per ATAK
   version. Lets the app use the TAK Server certificate that ATAK is already
@@ -38,8 +38,8 @@ cannot control the aircraft.
 ## Requirements
 - Android 8.0 (API 26) or newer phone or tablet with USB-C.
 - DJI Goggles N3 with a DJI Avata 360, or a DJI Avata 2 (position checked from
-  one flight). The original DJI Avata's position is sent but **unconfirmed**:
-  don't rely on it. Other DJI goggles and aircraft may work but are untested.
+  one flight). The original DJI Avata's and the DJI Neo's positions
+  are sent but **unconfirmed**: don't rely on them. Other DJI goggles and aircraft may work but are untested.
 - To share the video beyond your own tablet: a video server such as MediaMTX
   (or UDP to a viewer on your network).
 - For the aircraft on the TAK map: a TAK Server.
