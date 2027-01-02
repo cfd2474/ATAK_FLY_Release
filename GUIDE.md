@@ -1,4 +1,4 @@
-# ATAK DJI FLY — pilot guide (v0.18.0)
+# ATAK DJI FLY — pilot guide (v0.19.0)
 
 ATAK DJI FLY sends the live FPV video and the aircraft's position from DJI
 goggles to TAK. You plug the goggles into an Android phone or tablet with a
@@ -8,6 +8,7 @@ cannot control the aircraft.
 
 > **Status: experimental.** Tested with DJI Goggles N3 and a DJI Avata 360.
 > The DJI Avata 2's position has been checked from one flight log.
+> The original DJI Avata's position is sent but **unconfirmed**: don't rely on it.
 > Release notes say which features haven't been tried on real hardware yet.
 > Fly by the rules that apply to you. This app is not a flight instrument.
 
@@ -27,8 +28,10 @@ cannot control the aircraft.
 ## 1. What you need
 - An Android phone or tablet with USB-C, Android 8.0 or newer.
 - DJI Goggles N3 with a DJI Avata 360, or a DJI Avata 2 (position checked from
-  one flight). Other DJI goggles and aircraft may work but are untested. The DJI Goggles 2 with an Avata (1) has shown video
-  only, without position.
+  one flight). Other DJI goggles and aircraft may work but are untested. The original DJI Avata with
+  DJI Goggles 2 has shown video on the ground. Its position is sent but
+  **unconfirmed**, and TAK may show its battery as 0% because the app can't
+  read it.
 - A USB-C cable from the goggles to the phone or tablet.
 - Where the video goes. Pick one:
   - **ATAK on the same tablet:** nothing else needed, because the app has a
